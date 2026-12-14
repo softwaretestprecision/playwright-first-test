@@ -24,12 +24,12 @@ npx playwright show-report     # open the HTML report
 ## Starting from zero instead
 `npm init playwright@latest` creates the same layout. This repo is what you get after following the video.
 
-Want a full framework (Page Objects, fixtures, auth, CI) instead of a single test file? See the starter frameworks at https://swtestprecision.gumroad.com
+Want a full framework (Page Objects, fixtures, auth, CI) instead of a single test file? See the starter frameworks at https://softwaretestprecision.com/templates
 
 ---
 
 ## Software Test Precision
 - 📺 YouTube: https://www.youtube.com/@softwaretestprecision
-- 🧰 Templates & starter frameworks: https://swtestprecision.gumroad.com
+- 🧰 Templates & starter frameworks: https://softwaretestprecision.com/templates
 
 License: MIT (see `LICENSE`).
